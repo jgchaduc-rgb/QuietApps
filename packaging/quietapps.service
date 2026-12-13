@@ -1,0 +1,14 @@
+[Unit]
+Description=QuietApps - profils par application du clavier be quiet! Light Mount
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/python3 -P -m quietapps.daemon
+Environment=PYTHONPATH=%h/.local/share/quietapps
+WorkingDirectory=%h/.local/share/quietapps
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=QuietApps
+GenericName=Profils clavier par application
+Comment=Touches M1–M5 et éclairage du be quiet! Light Mount selon l'application active
+Exec=env PYTHONPATH=%h/.local/share/quietapps python3 -m quietapps.gui
+Icon=input-keyboard
+Categories=Settings;HardwareSettings;

@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "quietapps",
+        "Name": "QuietApps",
+        "Description": "Signale la fenêtre active à QuietApps (profils par application du clavier be quiet! Light Mount)",
+        "License": "GPL-3.0-or-later",
+        "Version": "0.1.0",
+        "EnabledByDefault": false
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script"
+}
